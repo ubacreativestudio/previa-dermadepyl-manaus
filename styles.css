@@ -105,20 +105,21 @@ section { padding: 96px 0; }
 .stars.big { font-size: 28px; }
 .hero-cta { display: flex; gap: 14px; flex-wrap: wrap; margin-bottom: 20px; }
 .hero-note { font-size: 14.5px; color: var(--muted); }
-.hero-media { position: relative; margin-top: 8px; }
+.hero-media { margin-top: 8px; }
 .hero-media > img {
   width: 100%; height: 600px; object-fit: cover; object-position: center 20%;
   border-radius: 4px 120px 4px 4px; box-shadow: var(--shadow);
 }
+/* Citação e selo ABAIXO da foto, em fluxo normal — texto nunca cobre a imagem */
 .hero-quote-card {
-  position: absolute; left: -56px; bottom: 96px; max-width: 290px;
+  margin-top: 16px; max-width: none;
   background: #fff; border-radius: 4px; padding: 22px 24px;
   box-shadow: var(--shadow); border-top: 3px solid var(--gold);
 }
 .hero-quote-card blockquote { font-family: 'Fraunces', serif; font-style: italic; font-size: 20px; line-height: 1.4; color: var(--ink); }
 .hero-quote-card figcaption { margin-top: 10px; font-size: 12.5px; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
 .hero-badge {
-  position: absolute; right: 18px; bottom: -18px;
+  display: inline-block; margin-top: 14px;
   background: var(--ink); color: #EFE4CC; border-radius: 999px; padding: 10px 20px;
   font-size: 13.5px; box-shadow: var(--shadow);
 }
@@ -301,7 +302,6 @@ section { padding: 96px 0; }
 @media (max-width: 960px) {
   .hero-grid, .about-grid, .visit-grid, .results-grid, .plan-grid { grid-template-columns: 1fr; gap: 40px; }
   .hero-media > img { height: 480px; }
-  .hero-quote-card { left: 12px; bottom: 60px; }
   .about-media img { height: 420px; }
   .service-feature { grid-template-columns: 1fr; }
   .service-feature-media img { min-height: 300px; height: 320px; }
@@ -323,8 +323,6 @@ section { padding: 96px 0; }
   .site-footer { padding-bottom: 88px; }
   .why-grid, .steps-list { grid-template-columns: 1fr; }
   .hero-media > img { height: 380px; border-radius: 4px 72px 4px 4px; }
-  .hero-quote-card { position: static; margin-top: 16px; max-width: none; }
-  .hero-badge { position: static; display: inline-block; margin-top: 14px; }
   .pains-list li { grid-template-columns: 1fr; gap: 6px; padding: 26px 0; }
   .service-feature-body { padding: 36px 26px; }
   .plan-list { padding: 22px 24px; }
