@@ -41,11 +41,22 @@ Não é o site oficial da clínica — é uma demonstração para a DermaDepyl a
 ## Imagens (assets/)
 
 - logo.jpg — logo real da DermaDepyl (Instagram)
-- hero-facial.jpg — massagem facial (banco de imagem)
-- serv-laser.webp — depilação a laser / pele lisa (banco de imagem)
+- hero-pele.jpg — detalhe real de pele com textura e poros (banco de imagem, escolhido por ilustrar a frase da clínica "Pele de verdade tem textura")
+- serv-laser-proc.webp — depilação a laser sendo realizada (banco de imagem, detalhe de procedimento)
+- serv-laser.webp — pele lisa após protocolo de depilação (banco de imagem)
 - serv-labial.jpg — preenchimento labial (banco de imagem)
+- serv-labial-alt.jpg — preenchimento labial, detalhe (banco de imagem)
 - serv-tatuagem.jpg — remoção de tatuagem a laser (banco de imagem)
-- serv-labial-alt.jpg — reserva (não usada no site)
+
+As fotos dos posts do Instagram da clínica NÃO estavam disponíveis para download via API nem via web (Instagram exige login) — só a logo (foto de perfil) é real da clínica. As demais fotos são de banco de imagem, com critério editorial (detalhe de procedimento, textura de pele, nada de clichê de spa), e devem ser trocadas por fotos reais da clínica na versão final.
+
+## Versão 2 (08/12/2026) — rebuild pelo Framework Universal de Prospecção da Ubá
+
+- 15 seções do framework (adaptadas): header, hero, barra de autoridade, sobre, serviços, problemas que resolve, diferenciais, como funciona, resultados, depoimentos reais (frase da própria clínica + link para o Google, sem depoimento inventado), estrutura/localização, FAQ, CTA final, footer.
+- Copy reescrita com as palavras reais da clínica, extraídas das legendas do Instagram (ago–nov/2026): "Menos pelos, mais liberdade", "Pele de verdade tem textura", "Sua tatuagem não precisa fazer parte da sua história para sempre", "Botox sozinho não faz milagre", "Aqui, você não faz apenas um procedimento. Você vive a experiência DermaDepyl."
+- Design editorial assimétrico (nada de grades simétricas genéricas): tipografia Fraunces, hero com foto de textura de pele e citação da clínica, seção de problemas em lista numerada, como funciona em linha do tempo, FAQ em acordeão.
+- SEO: Open Graph, JSON-LD (BeautySalon), canonical, favicon com a logo real.
+- Preço DERMA 365 (12x R$ 699) mantido — é o valor publicado pela própria clínica em 25/08/2026; confirmar vigência antes de mostrar à cliente.
 
 ## Publicação
 
