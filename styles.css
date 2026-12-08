@@ -18,6 +18,7 @@
 }
 * { margin: 0; padding: 0; box-sizing: border-box; }
 html { scroll-behavior: smooth; }
+html, body { overflow-x: clip; }
 body {
   font-family: 'Jost', system-ui, -apple-system, 'Segoe UI', sans-serif;
   background: var(--cream);
@@ -128,7 +129,7 @@ section { padding: 96px 0; }
 .authority-inner { display: flex; align-items: center; justify-content: center; gap: 22px; flex-wrap: wrap; color: #D8C9B0; font-size: 16px; }
 .authority-inner strong { font-family: 'Fraunces', serif; font-size: 22px; color: var(--gold); margin-right: 6px; }
 .authority-inner .dot { color: var(--gold); }
-.authority-inner a { color: #fff; text-decoration: none; border-bottom: 1px solid var(--gold); font-weight: 400; }
+.authority-inner a { color: #fff; text-decoration: none; border-bottom: 1px solid var(--gold); font-weight: 400; display: inline-block; padding: 10px 2px; }
 .authority-inner a:hover { color: var(--gold); }
 
 /* About */
@@ -169,7 +170,7 @@ section { padding: 96px 0; }
 .service-row-media img { width: 100%; height: 380px; object-fit: cover; border-radius: var(--radius); box-shadow: var(--shadow); }
 .service-row-body h3 { font-size: clamp(25px, 3vw, 31px); margin-bottom: 12px; }
 .service-row-body p { color: var(--brown); margin-bottom: 16px; }
-.service-row-body a { font-weight: 500; text-decoration: none; }
+.service-row-body a { font-weight: 500; text-decoration: none; display: inline-block; padding: 10px 2px; }
 .service-row-body a:hover { text-decoration: underline; }
 .more-services { margin-top: 56px; background: var(--blush); border-radius: var(--radius); padding: 24px 30px; text-align: center; color: var(--brown); }
 
@@ -253,10 +254,11 @@ section { padding: 96px 0; }
 .contact-list { list-style: none; margin: 26px 0; }
 .contact-list li { padding: 13px 0; border-bottom: 1px solid var(--line); color: var(--brown); }
 .contact-list li strong { color: var(--ink); font-weight: 500; }
-.contact-list a { color: var(--ink); text-decoration: none; border-bottom: 1px solid var(--gold); }
+.contact-list a { color: var(--ink); text-decoration: none; border-bottom: 1px solid var(--gold); display: inline-block; padding: 9px 0; }
 .visit-cta { display: flex; gap: 14px; flex-wrap: wrap; }
 .visit-map iframe { width: 100%; height: 460px; border: 0; border-radius: var(--radius); box-shadow: var(--shadow); }
 .map-link { margin-top: 12px; font-size: 15px; }
+.map-link a { display: inline-block; padding: 10px 0; }
 
 /* Final CTA */
 .final-cta { background: linear-gradient(135deg, #241811, #5C4632 60%, var(--gold-dark)); color: #fff; text-align: center; }
@@ -265,7 +267,7 @@ section { padding: 96px 0; }
 .final-cta p { color: #F0E6D2; margin-bottom: 14px; }
 .final-cta .btn-big { margin: 22px 0 18px; }
 .final-phone { font-size: 15px; }
-.final-phone a { color: #fff; text-decoration: none; border-bottom: 1px solid var(--gold); }
+.final-phone a { color: #fff; text-decoration: none; border-bottom: 1px solid var(--gold); display: inline-block; padding: 10px 2px; }
 
 /* Footer */
 .site-footer { background: var(--ink-deep); color: #D8C9B0; padding: 56px 0 0; }
@@ -274,7 +276,7 @@ section { padding: 96px 0; }
 .footer-brand p { font-size: 15px; line-height: 1.6; }
 .footer-brand strong { color: #fff; font-family: 'Fraunces', serif; font-size: 20px; }
 .footer-links { display: flex; flex-direction: column; gap: 10px; }
-.footer-links a { color: #D8C9B0; text-decoration: none; font-size: 15px; }
+.footer-links a { color: #D8C9B0; text-decoration: none; font-size: 15px; display: inline-block; padding: 10px 0; }
 .footer-links a:hover { color: var(--gold); }
 .footer-bottom { border-top: 1px solid rgba(216,201,176,.2); padding: 20px 24px 28px; display: flex; justify-content: space-between; gap: 20px; font-size: 13.5px; flex-wrap: wrap; }
 .preview-note { color: #B9A98C; }
@@ -315,6 +317,10 @@ section { padding: 96px 0; }
 }
 @media (max-width: 600px) {
   body { font-size: 16px; }
+  /* Header enxuto no celular: o CTA do topo some — o CTA do hero está logo abaixo */
+  .header-inner .btn { display: none; }
+  /* Folga no rodapé para o botão flutuante de WhatsApp não cobrir o texto final */
+  .site-footer { padding-bottom: 88px; }
   .why-grid, .steps-list { grid-template-columns: 1fr; }
   .hero-media > img { height: 380px; border-radius: 4px 72px 4px 4px; }
   .hero-quote-card { position: static; margin-top: 16px; max-width: none; }
